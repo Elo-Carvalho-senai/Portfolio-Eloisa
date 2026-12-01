@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#E5E4DE" />
+  <g stroke="#85847F" stroke-width="0.75" opacity="0.45">
+    <path d="M40 0V500M120 0V500M200 0V500M280 0V500M360 0V500M440 0V500M520 0V500M600 0V500M680 0V500M760 0V500" />
+    <path d="M0 50H800M0 130H800M0 210H800M0 290H800M0 370H800M0 450H800" />
+  </g>
+  <rect x="24" y="24" width="752" height="452" stroke="#171714" stroke-width="1.2" />
+  <text x="42" y="54" fill="#171714" font-family="monospace" font-size="13" letter-spacing="2">PRANCHA 01 // ARDUINO + SENSOR DHT11 + ESTACIONAMENTO</text>
+  <line x1="42" y1="66" x2="758" y2="66" stroke="#85847F" stroke-width="1" />
+
+  <!-- Arduino MCU block -->
+  <rect x="76" y="130" width="210" height="240" fill="#F0EFEA" stroke="#171714" stroke-width="1.8" />
+  <rect x="92" y="148" width="178" height="36" stroke="#171714" stroke-width="1" />
+  <text x="181" y="171" text-anchor="middle" fill="#171714" font-family="monospace" font-size="14" font-weight="bold">MICROCONTROLADOR</text>
+  <text x="181" y="210" text-anchor="middle" fill="#52514D" font-family="monospace" font-size="11">C++ // ENTRADAS E SAIDAS</text>
+  <rect x="136" y="232" width="90" height="72" stroke="#171714" stroke-width="1.2" />
+  <line x1="120" y1="246" x2="136" y2="246" stroke="#171714" stroke-width="1.2" />
+  <line x1="120" y1="262" x2="136" y2="262" stroke="#171714" stroke-width="1.2" />
+  <line x1="120" y1="278" x2="136" y2="278" stroke="#171714" stroke-width="1.2" />
+  <line x1="120" y1="294" x2="136" y2="294" stroke="#171714" stroke-width="1.2" />
+  <line x1="226" y1="246" x2="242" y2="246" stroke="#171714" stroke-width="1.2" />
+  <line x1="226" y1="262" x2="242" y2="262" stroke="#171714" stroke-width="1.2" />
+  <line x1="226" y1="278" x2="242" y2="278" stroke="#171714" stroke-width="1.2" />
+  <line x1="226" y1="294" x2="242" y2="294" stroke="#171714" stroke-width="1.2" />
+  <text x="181" y="346" text-anchor="middle" fill="#171714" font-family="monospace" font-size="11">D2  D4  D7  A0  GND</text>
+
+  <!-- Signal lines -->
+  <path d="M286 178H390V145H468" stroke="#171714" stroke-width="1.5" />
+  <path d="M286 245H468" stroke="#171714" stroke-width="1.5" />
+  <path d="M286 315H390V355H468" stroke="#171714" stroke-width="1.5" stroke-dasharray="5 4" />
+  <circle cx="286" cy="178" r="4" fill="#171714" />
+  <circle cx="286" cy="245" r="4" fill="#171714" />
+  <circle cx="286" cy="315" r="4" fill="#171714" />
+  <circle cx="390" cy="178" r="3" fill="#F0EFEA" stroke="#171714" stroke-width="1.5" />
+  <circle cx="390" cy="315" r="3" fill="#F0EFEA" stroke="#171714" stroke-width="1.5" />
+
+  <!-- DHT11 block -->
+  <rect x="468" y="102" width="246" height="84" fill="#F0EFEA" stroke="#171714" stroke-width="1.6" />
+  <text x="488" y="130" fill="#171714" font-family="monospace" font-size="13" font-weight="bold">DHT11 // TEMP + UMIDADE</text>
+  <line x1="488" y1="142" x2="694" y2="142" stroke="#85847F" stroke-width="1" />
+  <text x="488" y="164" fill="#52514D" font-family="monospace" font-size="11">LEITURA DIGITAL PERIODICA</text>
+
+  <!-- Potentiometer + LED -->
+  <rect x="468" y="206" width="246" height="84" fill="#F0EFEA" stroke="#171714" stroke-width="1.6" />
+  <circle cx="516" cy="248" r="20" stroke="#171714" stroke-width="1.5" />
+  <line x1="516" y1="248" x2="530" y2="234" stroke="#171714" stroke-width="1.8" />
+  <text x="554" y="242" fill="#171714" font-family="monospace" font-size="12" font-weight="bold">POTENCIOMETRO</text>
+  <text x="554" y="262" fill="#52514D" font-family="monospace" font-size="11">SINAL ANALOGICO -&gt; LED</text>
+
+  <!-- Parking system block -->
+  <rect x="468" y="312" width="246" height="88" fill="#171714" />
+  <text x="488" y="342" fill="#F0EFEA" font-family="monospace" font-size="12" font-weight="bold">PROJETO FINAL</text>
+  <text x="488" y="364" fill="#F0EFEA" font-family="monospace" font-size="11">SISTEMA DE ESTACIONAMENTO</text>
+  <text x="488" y="384" fill="#85847F" font-family="monospace" font-size="10">AUTOMACAO + INDICADORES</text>
+
+  <text x="42" y="454" fill="#52514D" font-family="monospace" font-size="11">FIG. 01 — INTEGRACAO SOFTWARE E HARDWARE</text>
+  <text x="758" y="454" text-anchor="end" fill="#52514D" font-family="monospace" font-size="11">ESCALA 1:1</text>
+</svg>

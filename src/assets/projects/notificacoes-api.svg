@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#E5E4DE" />
+  <rect x="24" y="24" width="752" height="452" stroke="#171714" stroke-width="1.2" />
+  <text x="42" y="54" fill="#171714" font-family="monospace" font-size="13" letter-spacing="2">PRANCHA 04 // API REST + OBSERVER + EVENTEMITTER</text>
+  <line x1="42" y1="66" x2="758" y2="66" stroke="#85847F" stroke-width="1" />
+
+  <!-- Event emitter node -->
+  <rect x="74" y="170" width="210" height="156" fill="#171714" />
+  <text x="179" y="218" text-anchor="middle" fill="#85847F" font-family="monospace" font-size="11">NODE.JS</text>
+  <text x="179" y="248" text-anchor="middle" fill="#F0EFEA" font-family="monospace" font-size="16" font-weight="bold">EventEmitter</text>
+  <text x="179" y="278" text-anchor="middle" fill="#F0EFEA" font-family="monospace" font-size="11">PADRAO OBSERVER</text>
+
+  <!-- Branches -->
+  <path d="M284 214H360V146H436" stroke="#171714" stroke-width="1.6" />
+  <path d="M284 248H436" stroke="#171714" stroke-width="1.6" />
+  <path d="M284 282H360V352H436" stroke="#171714" stroke-width="1.6" />
+  <circle cx="284" cy="214" r="4" fill="#F0EFEA" stroke="#171714" stroke-width="1.5" />
+  <circle cx="284" cy="248" r="4" fill="#F0EFEA" stroke="#171714" stroke-width="1.5" />
+  <circle cx="284" cy="282" r="4" fill="#F0EFEA" stroke="#171714" stroke-width="1.5" />
+
+  <!-- Observer 1 -->
+  <rect x="436" y="106" width="286" height="76" fill="#F0EFEA" stroke="#171714" stroke-width="1.6" />
+  <text x="456" y="138" fill="#171714" font-family="monospace" font-size="12" font-weight="bold">LISTENER // EVENTO EMITIDO</text>
+  <text x="456" y="160" fill="#52514D" font-family="monospace" font-size="11">Processamento desacoplado</text>
+
+  <!-- Observer 2 -->
+  <rect x="436" y="210" width="286" height="76" fill="#F0EFEA" stroke="#171714" stroke-width="1.6" />
+  <text x="456" y="242" fill="#171714" font-family="monospace" font-size="12" font-weight="bold">NODEMAILER // DISPARO</text>
+  <text x="456" y="264" fill="#52514D" font-family="monospace" font-size="11">Envio de notificacoes por e-mail</text>
+
+  <!-- Observer 3: Jest -->
+  <rect x="436" y="314" width="286" height="76" fill="#F0EFEA" stroke="#171714" stroke-width="1.6" />
+  <text x="456" y="346" fill="#171714" font-family="monospace" font-size="12" font-weight="bold">JEST // TESTES AUTOMATIZADOS</text>
+  <text x="456" y="368" fill="#52514D" font-family="monospace" font-size="11">Suites de verificacao da API</text>
+
+  <text x="42" y="454" fill="#52514D" font-family="monospace" font-size="11">FIG. 04 — FLUXO ORIENTADO A EVENTOS</text>
+  <text x="758" y="454" text-anchor="end" fill="#52514D" font-family="monospace" font-size="11">REST API</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#E5E4DE" />
+  <rect x="24" y="24" width="752" height="452" stroke="#171714" stroke-width="1.2" />
+  <text x="42" y="54" fill="#171714" font-family="monospace" font-size="13" letter-spacing="2">PRANCHA 03 // SISTEMA DE NOTIFICACOES — ARQUITETURA</text>
+  <line x1="42" y1="66" x2="758" y2="66" stroke="#85847F" stroke-width="1" />
+
+  <!-- Front-End -->
+  <rect x="64" y="136" width="186" height="218" fill="#F0EFEA" stroke="#171714" stroke-width="1.8" />
+  <rect x="64" y="136" width="186" height="38" fill="#171714" />
+  <text x="157" y="160" text-anchor="middle" fill="#F0EFEA" font-family="monospace" font-size="13" font-weight="bold">FRONT-END</text>
+  <text x="82" y="204" fill="#171714" font-family="monospace" font-size="12">React + Vite</text>
+  <text x="82" y="230" fill="#52514D" font-family="monospace" font-size="11">Integracao com API</text>
+  <text x="82" y="252" fill="#52514D" font-family="monospace" font-size="11">Consumo de dados</text>
+  <line x1="82" y1="278" x2="232" y2="278" stroke="#85847F" stroke-width="1" />
+  <text x="82" y="304" fill="#171714" font-family="monospace" font-size="11">Eventos &amp; Inscricoes</text>
+
+  <!-- Connection 1 -->
+  <line x1="250" y1="245" x2="306" y2="245" stroke="#171714" stroke-width="1.8" />
+  <polygon points="306,245 296,239 296,251" fill="#171714" />
+  <text x="278" y="232" text-anchor="middle" fill="#52514D" font-family="monospace" font-size="10">HTTP</text>
+
+  <!-- Back-End API -->
+  <rect x="308" y="114" width="194" height="262" fill="#F0EFEA" stroke="#171714" stroke-width="1.8" />
+  <rect x="308" y="114" width="194" height="38" fill="#171714" />
+  <text x="405" y="138" text-anchor="middle" fill="#F0EFEA" font-family="monospace" font-size="13" font-weight="bold">API BACK-END</text>
+  <text x="326" y="182" fill="#171714" font-family="monospace" font-size="12">Node.js + Express</text>
+  <text x="326" y="208" fill="#52514D" font-family="monospace" font-size="11">Swagger Docs</text>
+  <line x1="326" y1="230" x2="484" y2="230" stroke="#85847F" stroke-width="1" />
+  <text x="326" y="258" fill="#171714" font-family="monospace" font-size="12">Sequelize ORM</text>
+  <line x1="326" y1="282" x2="484" y2="282" stroke="#85847F" stroke-width="1" />
+  <text x="326" y="310" fill="#171714" font-family="monospace" font-size="12">Nodemailer</text>
+  <text x="326" y="334" fill="#52514D" font-family="monospace" font-size="11">Disparo por e-mail</text>
+
+  <!-- Connection 2 -->
+  <line x1="502" y1="195" x2="558" y2="195" stroke="#171714" stroke-width="1.8" />
+  <circle cx="558" cy="195" r="4" fill="#171714" />
+  <line x1="502" y1="312" x2="558" y2="312" stroke="#171714" stroke-width="1.8" stroke-dasharray="4 4" />
+  <polygon points="558,312 548,306 548,318" fill="#171714" />
+
+  <!-- MySQL DB -->
+  <rect x="560" y="122" width="178" height="142" fill="#F0EFEA" stroke="#171714" stroke-width="1.8" />
+  <text x="578" y="152" fill="#171714" font-family="monospace" font-size="13" font-weight="bold">MYSQL</text>
+  <line x1="578" y1="164" x2="720" y2="164" stroke="#85847F" stroke-width="1" />
+  <text x="578" y="190" fill="#171714" font-family="monospace" font-size="11">[TBL] PARTICIPANTES</text>
+  <text x="578" y="214" fill="#171714" font-family="monospace" font-size="11">[TBL] EVENTOS</text>
+  <text x="578" y="238" fill="#171714" font-family="monospace" font-size="11">[TBL] INSCRICOES</text>
+
+  <!-- Email output -->
+  <rect x="560" y="282" width="178" height="90" fill="#171714" />
+  <text x="578" y="314" fill="#F0EFEA" font-family="monospace" font-size="12" font-weight="bold">NOTIFICACOES</text>
+  <text x="578" y="340" fill="#85847F" font-family="monospace" font-size="11">E-MAIL AUTOMATICO</text>
+
+  <text x="42" y="454" fill="#52514D" font-family="monospace" font-size="11">FIG. 03 — INTEGRACAO FRONT-END + API + BANCO DE DADOS</text>
+  <text x="758" y="454" text-anchor="end" fill="#52514D" font-family="monospace" font-size="11">GRUPO 3</text>
+</svg>

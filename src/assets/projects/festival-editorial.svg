@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#E5E4DE" />
+  <rect x="24" y="24" width="752" height="452" stroke="#171714" stroke-width="1.2" />
+  <text x="42" y="54" fill="#171714" font-family="monospace" font-size="13" letter-spacing="2">PRANCHA 02 // FESTIVAL SABORES DA ALTA PAULISTA</text>
+  <line x1="42" y1="66" x2="758" y2="66" stroke="#85847F" stroke-width="1" />
+
+  <!-- Editorial wireframe page -->
+  <rect x="74" y="96" width="440" height="330" fill="#F0EFEA" stroke="#171714" stroke-width="1.8" />
+  <line x1="74" y1="130" x2="514" y2="130" stroke="#171714" stroke-width="1" />
+  <text x="94" y="118" fill="#171714" font-family="monospace" font-size="11">IR PARA CONTEUDO PRINCIPAL [TAB]</text>
+  <rect x="92" y="104" width="212" height="20" stroke="#171714" stroke-width="1" stroke-dasharray="3 3" />
+
+  <text x="94" y="182" fill="#171714" font-family="serif" font-size="28" font-weight="bold">Sabores da</text>
+  <text x="94" y="216" fill="#171714" font-family="serif" font-size="28" font-weight="bold">Alta Paulista</text>
+  <line x1="94" y1="234" x2="260" y2="234" stroke="#171714" stroke-width="2" />
+  <line x1="94" y1="252" x2="360" y2="252" stroke="#85847F" stroke-width="1.2" />
+  <line x1="94" y1="268" x2="320" y2="268" stroke="#85847F" stroke-width="1.2" />
+
+  <rect x="94" y="294" width="120" height="96" stroke="#171714" stroke-width="1.2" />
+  <rect x="230" y="294" width="120" height="96" stroke="#171714" stroke-width="1.2" />
+  <rect x="366" y="294" width="128" height="96" stroke="#171714" stroke-width="1.2" />
+  <text x="108" y="320" fill="#171714" font-family="monospace" font-size="10">PROGRAMACAO</text>
+  <text x="244" y="320" fill="#171714" font-family="monospace" font-size="10">ATRACOES</text>
+  <text x="380" y="320" fill="#171714" font-family="monospace" font-size="10">FAQ + FOCO</text>
+  <line x1="108" y1="336" x2="196" y2="336" stroke="#85847F" stroke-width="1" />
+  <line x1="244" y1="336" x2="332" y2="336" stroke="#85847F" stroke-width="1" />
+  <line x1="380" y1="336" x2="474" y2="336" stroke="#85847F" stroke-width="1" />
+
+  <!-- Accessibility stamp panel -->
+  <rect x="546" y="96" width="180" height="162" fill="#171714" />
+  <text x="636" y="138" text-anchor="middle" fill="#85847F" font-family="monospace" font-size="11">LIGHTHOUSE</text>
+  <text x="636" y="188" text-anchor="middle" fill="#F0EFEA" font-family="serif" font-size="42" font-weight="bold">96</text>
+  <text x="636" y="216" text-anchor="middle" fill="#F0EFEA" font-family="monospace" font-size="12">/ 100 ACESSIBILIDADE</text>
+
+  <rect x="546" y="280" width="180" height="146" fill="#F0EFEA" stroke="#171714" stroke-width="1.6" />
+  <text x="564" y="314" fill="#171714" font-family="monospace" font-size="12" font-weight="bold">AXE DEVTOOLS</text>
+  <line x1="564" y1="326" x2="708" y2="326" stroke="#85847F" stroke-width="1" />
+  <text x="564" y="356" fill="#171714" font-family="monospace" font-size="12">0 VIOLACOES</text>
+  <text x="564" y="382" fill="#52514D" font-family="monospace" font-size="10">TECLADO + FOCO VISIVEL</text>
+  <text x="564" y="402" fill="#52514D" font-family="monospace" font-size="10">REACT + TAILWIND CSS</text>
+
+  <text x="42" y="454" fill="#52514D" font-family="monospace" font-size="11">FIG. 02 — INTERFACE EDITORIAL E ACESSIVEL</text>
+  <text x="758" y="454" text-anchor="end" fill="#52514D" font-family="monospace" font-size="11">WCAG</text>
+</svg>
